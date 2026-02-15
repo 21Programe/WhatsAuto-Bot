@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+venv/
+.env
+.vscode/
+
+# Ignorar pastas de sessão do Chrome (MUITO IMPORTANTE)
+pasta_sessao_bot/
+sessao_bot/
+sessao_bot*/
